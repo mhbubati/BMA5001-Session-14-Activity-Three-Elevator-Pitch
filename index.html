@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Innovation Manager's Dilemma – Bonus Activity</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+            background: #fafbfc;
+            color: #1a1a2e;
+            padding: 30px 40px;
+            line-height: 1.6;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .header {
+            border-bottom: 4px solid #003366;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+
+        .header .module-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #003366;
+            letter-spacing: 0.3px;
+        }
+
+        .header .session-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #003366;
+            margin-top: 2px;
+        }
+
+        .header .activity-type {
+            font-size: 15px;
+            color: #555;
+            margin-top: 2px;
+            font-weight: 500;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #003366;
+            margin-bottom: 4px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 20px;
+            border-left: 4px solid #003366;
+            padding-left: 16px;
+            background: #f5f7fa;
+            padding: 12px 18px;
+            border-radius: 4px;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: #003366;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #e0e7ee;
+            padding-bottom: 6px;
+        }
+
+        h3 {
+            font-size: 20px;
+            color: #1a3a5c;
+            margin-top: 20px;
+            margin-bottom: 6px;
+        }
+
+        p {
+            margin-bottom: 14px;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        ul, ol {
+            margin: 10px 0 15px 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .highlight-box {
+            background: #f0f7ff;
+            border-left: 5px solid #003366;
+            padding: 16px 20px;
+            margin: 18px 0;
+            border-radius: 4px;
+            font-size: 17px;
+        }
+
+        .highlight-box strong {
+            color: #003366;
+        }
+
+        .quote-box {
+            background: #f5f7fa;
+            border-left: 5px solid #2ECC71;
+            padding: 16px 22px;
+            margin: 18px 0;
+            border-radius: 4px;
+            font-style: italic;
+            color: #1a3a5c;
+            font-size: 17px;
+        }
+
+        .quote-box .source {
+            font-style: normal;
+            font-weight: 600;
+            margin-top: 6px;
+            color: #003366;
+        }
+
+        .key-takeaway {
+            background: #e8f8f0;
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin: 18px 0;
+            border-left: 5px solid #2ECC71;
+        }
+
+        .key-takeaway strong {
+            color: #1a7a4a;
+        }
+
+        .dilemma-box {
+            background: #fef9e7;
+            border-left: 5px solid #F39C12;
+            padding: 18px 22px;
+            margin: 18px 0;
+            border-radius: 4px;
+            font-size: 17px;
+        }
+
+        .dilemma-box .ceo-quote {
+            font-style: italic;
+            color: #1a3a5c;
+            padding-left: 16px;
+            border-left: 3px solid #F39C12;
+            margin: 10px 0 8px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0 22px;
+            font-size: 16px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+        }
+
+        th {
+            background: #003366;
+            color: white;
+            padding: 12px 14px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px 14px;
+            border-bottom: 1px solid #e0e7ee;
+            vertical-align: top;
+        }
+
+        tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .argument-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 16px 0 20px;
+        }
+
+        .argument-card {
+            background: #f5f7fa;
+            border-radius: 10px;
+            padding: 14px 16px;
+            border-left: 4px solid #003366;
+        }
+
+        .argument-card .concern {
+            font-weight: 700;
+            color: #003366;
+            font-size: 16px;
+        }
+
+        .argument-card .response {
+            color: #1a3a5c;
+            font-size: 15px;
+            margin-top: 4px;
+        }
+
+        .footer {
+            margin-top: 45px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e7ee;
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+        }
+
+        .footer .module-code {
+            font-weight: 700;
+            color: #003366;
+        }
+
+        .footer .divider {
+            color: #ccc;
+            padding: 0 8px;
+        }
+
+        @media print {
+            body {
+                padding: 25px 30px;
+                background: white;
+            }
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 18px;
+            }
+            h1 {
+                font-size: 26px;
+            }
+            h2 {
+                font-size: 20px;
+            }
+            h3 {
+                font-size: 18px;
+            }
+            p, li {
+                font-size: 15px;
+            }
+            table {
+                font-size: 14px;
+                display: block;
+                overflow-x: auto;
+            }
+            th, td {
+                padding: 8px 10px;
+            }
+            .argument-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- HEADER -->
+    <!-- ============================================================ -->
+
+    <div class="header">
+        <div class="module-name">Innovation Management - BMA5001</div>
+        <div class="session-title">Session 14: Sustainable Innovation</div>
+        <div class="activity-type">Bonus Activity – The Innovation Manager's Dilemma</div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- TITLE -->
+    <!-- ============================================================ -->
+
+    <h1>🏆 The Innovation Manager's Dilemma</h1>
+    <div class="subtitle">A Decision-Making Challenge in Sustainable Innovation</div>
+
+    <!-- ============================================================ -->
+    <!-- THE SITUATION -->
+    <!-- ============================================================ -->
+
+    <h2>📖 The Situation</h2>
+
+    <p>
+        You are the <strong>Innovation Manager</strong> at <strong>ElectroTech</strong>, a large global electronics company
+        that manufactures smartphones, tablets, and laptops. Your company has been a market leader for over a decade,
+        known for cutting-edge technology, sleek design, and premium pricing.
+    </p>
+
+    <p>
+        The CEO has read about <strong>Fairphone</strong> and is impressed by their modular, repairable design and ethical sourcing.
+        She wants to know if ElectroTech can follow a similar path — but she is deeply concerned about the business implications.
+    </p>
+
+    <div class="dilemma-box">
+        <p><strong>She has called you into her office and says:</strong></p>
+
+        <div class="ceo-quote">
+            "I love the idea of making our phones more sustainable. But I have three major concerns:"
+        </div>
+
+        <p style="margin-top: 10px;">
+            1️⃣ <strong>Cost</strong> — our phones are already expensive to make. Modular design and ethical sourcing will increase costs. How do we stay profitable?
+        </p>
+        <p>
+            2️⃣ <strong>Customers</strong> — will our customers care? Will they pay more? Or will they just buy cheaper phones from our competitors?
+        </p>
+        <p>
+            3️⃣ <strong>Competitors</strong> — if we lead on sustainability, will competitors copy us and steal our advantage? Or will they undercut us and take our market share?
+        </p>
+
+        <div class="ceo-quote" style="margin-top: 12px;">
+            "I need you to give me a clear, realistic plan. And I need to be convinced that this is not just good for the planet — it is good for our business."
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- YOUR TASK -->
+    <!-- ============================================================ -->
+
+    <h2>🧪 Your Task</h2>
+
+    <p>
+        Prepare a <strong>1-minute pitch</strong> to the CEO. Your pitch must address all <strong>three concerns</strong>
+        and convince her that sustainable innovation is not just ethical — it is <strong>strategic</strong>.
+    </p>
+
+    <h3>Pitch Structure</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Element</th>
+                <th>What to Include</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>1. The Problem</strong></td>
+                <td>Why the current business model is unsustainable (e-waste, reputation, regulation)</td>
+            </tr>
+            <tr>
+                <td><strong>2. The Opportunity</strong></td>
+                <td>What Fairphone and others show is possible (brand loyalty, differentiation, cost savings)</td>
+            </tr>
+            <tr>
+                <td><strong>3. Your Proposed Solution</strong></td>
+                <td>A phased, realistic plan — not a radical overnight shift</td>
+            </tr>
+            <tr>
+                <td><strong>4. The Business Case</strong></td>
+                <td>How this will save money, attract customers, and build long-term competitive advantage</td>
+            </tr>
+            <tr>
+                <td><strong>5. The Ask</strong></td>
+                <td>What you need from the CEO to proceed (budget, time, leadership support)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- ============================================================ -->
+    <!-- KEY ARGUMENTS -->
+    <!-- ============================================================ -->
+
+    <h2>💡 Key Arguments You Could Use (For Inspiration)</h2>
+
+    <div class="argument-grid">
+        <div class="argument-card">
+            <div class="concern">1️⃣ Cost</div>
+            <div class="response">
+                Yes, modular design costs more upfront — but it reduces long-term costs through fewer returns,
+                lower warranty claims, and extended product life. Customers pay a premium for repairability.
+            </div>
+        </div>
+        <div class="argument-card">
+            <div class="concern">2️⃣ Customers</div>
+            <div class="response">
+                Studies show that 60% of consumers would pay more for sustainable products.
+                Fairphone has a loyal, growing customer base despite higher prices.
+            </div>
+        </div>
+        <div class="argument-card">
+            <div class="concern">3️⃣ Competitors</div>
+            <div class="response">
+                Being a first mover gives us brand leadership. Competitors will follow — but we will be remembered
+                as the one that led the change.
+            </div>
+        </div>
+        <div class="argument-card">
+            <div class="concern">4️⃣ Regulation</div>
+            <div class="response">
+                The EU is tightening e-waste and right-to-repair laws. If we act now, we will be ahead of regulation,
+                not scrambling to catch up.
+            </div>
+        </div>
+    </div>
+
+    <div class="key-takeaway">
+        <strong>💡 Key Insight:</strong> Sustainable innovation is not a cost — it is an investment in the future of the business.
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- KEY TAKEAWAYS -->
+    <!-- ============================================================ -->
+
+    <h2>🔑 Key Takeaways</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Lesson</th>
+                <th>Why It Matters</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Leadership requires courage</strong></td>
+                <td>Innovation managers must advocate for change, even when it is risky</td>
+            </tr>
+            <tr>
+                <td><strong>Business case matters</strong></td>
+                <td>Sustainability must be framed as a strategic advantage, not just ethics</td>
+            </tr>
+            <tr>
+                <td><strong>First-mover advantage</strong></td>
+                <td>Leading on sustainability builds brand loyalty and competitive differentiation</td>
+            </tr>
+            <tr>
+                <td><strong>Regulation is coming</strong></td>
+                <td>Acting now is cheaper than scrambling to comply later</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- ============================================================ -->
+    <!-- SOURCES -->
+    <!-- ============================================================ -->
+
+    <h2>📚 Sources for Further Reading</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 30%;">Source</th>
+                <th>What It Covers</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Fairphone Official Website</strong></td>
+                <td><a href="https://www.fairphone.com" target="_blank">www.fairphone.com</a></td>
+            </tr>
+            <tr>
+                <td><strong>European Commission – Right to Repair</strong></td>
+                <td><a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_23_1794" target="_blank">ec.europa.eu</a></td>
+            </tr>
+            <tr>
+                <td><strong>Deloitte – Consumer Sustainability Survey</strong></td>
+                <td><a href="https://www2.deloitte.com/uk/en/pages/consumer-business/articles/sustainable-consumer.html" target="_blank">www.deloitte.com</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- ============================================================ -->
+    <!-- FOOTER -->
+    <!-- ============================================================ -->
+
+    <div class="footer">
+        <p>
+            <span class="module-code">BMA5001</span>
+            <span class="divider">|</span>
+            Innovation Management
+            <span class="divider">|</span>
+            Session 14: Sustainable Innovation
+        </p>
+        <p style="margin-top: 6px; font-size: 13px;">
+            📄 Bonus Activity – The Innovation Manager's Dilemma
+        </p>
+    </div>
+
+</body>
+</html>
